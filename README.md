@@ -21,7 +21,7 @@ Android 8.0 及以上手机，英语转简体中文。点按一次翻译当前�
 
 ## 构建与检查
 
-用 Android Studio 打开本目录，使用 JDK 17、Android SDK 35、Build Tools 35.0.0，确保能访问 Google Maven、Maven Central 和 Gradle 下载服务。运行 ./gradlew assembleDebug（Windows 使用 gradlew.bat assembleDebug），输出位于 app/build/outputs/apk/debug/。签名密钥不在源码内，自行构建的不同签名版本需先卸载旧版，卸载会清除本地模型。
+用 Android Studio 打开本目录，使用 JDK 17、Android SDK 35、Build Tools 35.0.0，确保能访问 Google Maven、Maven Central 和 Gradle 下载服务。运行 `sh gradlew assembleDebug`（Windows 使用 `gradlew.bat assembleDebug`），输出位于 app/build/outputs/apk/debug/。签名密钥不在源码内，自行构建的不同签名版本需先卸载旧版，卸载会清除本地模型。
 
 可独立执行英文筛选测试：
 ```sh
